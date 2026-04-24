@@ -1,0 +1,12 @@
+{
+  "name": "srm-full-stack",
+  "version": "1.0.0",
+  "description": "Monorepo for SRM Graph Intelligence API",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --prefix frontend",
+    "install-all": "npm install --prefix frontend && npm install --prefix backend",
+    "start": "npm start --prefix backend",
+    "dev": "npm run dev --prefix backend & npm run dev --prefix frontend"
+  }
+}

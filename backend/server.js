@@ -70,3 +70,5 @@ app.listen(PORT, () => {
     console.log(`[PRO] Server is running on port ${PORT}`);
     console.log(`[DOCS] Swagger available at http://localhost:${PORT}/api-docs`);
 });
+
+module.exports = app;
