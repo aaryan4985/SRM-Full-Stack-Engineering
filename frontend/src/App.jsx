@@ -21,7 +21,7 @@ import {
   Code2
 } from 'lucide-react';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/bfhl';
+const API_URL = "/_/backend/bfhl";
 
 function App() {
   const [input, setInput] = useState('{\n  "data": ["A->B", "A->C", "B->D", "X->Y", "Y->Z", "Z->X"]\n}');
